@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [Sic 'Em Dawgs speaker plate](sic-em-dawgs-speaker-plate/) | <img src="sic-em-dawgs-speaker-plate/images/front.jpg" width="260" alt="Black, white and red speaker plate mounted on a hard case"> | [3MF file](https://github.com/jbeck22/3D-Files/raw/main/sic-em-dawgs-speaker-plate/sic-em-dawgs-plate-v2-wide.3mf) |
 | [Penn State speaker plate](penn-state-words-speaker-plate/) | <img src="penn-state-words-speaker-plate/images/front.png" width="260" alt="Drawing of a blue, white and gray speaker plate with Penn State Nittany Lions lettering"> | [3MF file](https://github.com/jbeck22/3D-Files/raw/main/penn-state-words-speaker-plate/penn-state-words-speaker-plate.3mf) |
+| [Rise Up speaker plate](rise-up-speaker-plate/) | <img src="rise-up-speaker-plate/images/front.png" width="260" alt="Drawing of a black, white and red speaker plate with Rise Up lettering"> | [3MF file](https://github.com/jbeck22/3D-Files/raw/main/rise-up-speaker-plate/rise-up-speaker-plate.3mf) |
 
 To download everything at once, use the green **Code** button at the top of the page, then **Download ZIP**. You don't need a GitHub account.
 
